@@ -411,5 +411,6 @@ const TOOL_SOURCES = [
   { cite: "Stare, Jurij. <i>Light Pollution Map</i>. www.lightpollutionmap.info.", url: "https://www.lightpollutionmap.info" },
   { cite: "<i>SkySafari</i>. Simulation Curriculum, skysafariastronomy.com.", url: "https://skysafariastronomy.com" },
   { cite: "<i>Star Walk 2</i> and <i>Sky Tonight</i>. Vito Technology, starwalk.space.", url: "https://starwalk.space" },
-  { cite: "<i>Stellarium</i>. Stellarium Astronomy Software, stellarium.org.", url: "https://stellarium.org" }
+  { cite: "<i>Stellarium</i>. Stellarium Astronomy Software, stellarium.org.", url: "https://stellarium.org" },
+  { cite: "“Interactive Night Sky Map.” <i>Time and Date</i>, www.timeanddate.com/astronomy/night/.", url: "https://www.timeanddate.com/astronomy/night/" }
 ];
